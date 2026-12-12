@@ -1,3 +1,4 @@
+```text
 --- Profile Card ---
 Name: Ani
 City: Tbilisi
@@ -8,3 +9,4 @@ Active Student: true
 firstName type: string
 sessionsDone type: number
 isStudent type: boolean
+```
